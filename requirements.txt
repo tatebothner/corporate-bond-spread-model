@@ -1,0 +1,10 @@
+# Versions used to run credit_spread_model.ipynb (Python 3.13.15)
+pandas==3.0.5
+pyarrow==25.0.1
+numpy==2.5.4
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1          # on macOS also needs: brew install libomp
+shap==0.54.1
+jupyter==1.1.1

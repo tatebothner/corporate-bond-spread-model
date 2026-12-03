@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# old local copies
+old/
+
+# data (licensed TRACE / WRDS data, not redistributed)
+*.parquet
